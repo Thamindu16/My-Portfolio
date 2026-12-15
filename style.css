@@ -309,6 +309,10 @@ section {
     border-color: rgba(0, 122, 255, 0.3);
 }
 
+.skill-group-wide {
+    grid-column: 1 / -1;
+}
+
 .skill-category-title {
     font-size: 1.1rem;
     font-weight: 700;
@@ -390,7 +394,7 @@ section {
 /* --- Projects Section --- */
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: repeat(2, 1fr);
     gap: 30px;
 }
 
@@ -683,6 +687,12 @@ footer {
     }
 
     .activities-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .projects-grid {
         grid-template-columns: 1fr;
     }
 }
